@@ -1,0 +1,7 @@
+-r requirements.txt
+faiss-cpu==1.8.0.post1
+# Khuyên dùng faiss-cpu qua pip cho đơn giản.
+# (faiss-gpu có thể dùng qua conda: conda install -c pytorch faiss-gpu, nếu team cần)
+# Torch (Linux):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+#   hoặc theo phiên bản CUDA có sẵn trên máy

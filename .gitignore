@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.conda/
+.env
+.ipynb_checkpoints/
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Project caches / heavy artifacts
+cache/
+out/
+logs/
+checkpoints/
+runs/
+
+# DO NOT COMMIT raw data
+# (đường dẫn chỉnh theo của bạn)
+E:/AIC/Batch1/BACKUP/
+E:\AIC\Batch1\BACKUP/
+E:/AIC/hf-cache/
+E:\AIC\hf-cache/
+
+# FiftyOne
+.fiftyone/

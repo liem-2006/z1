@@ -1,0 +1,28 @@
+LINK CHATGPT MÀ TAO ĐÃ DÙNG:
+https://chatgpt.com/share/68ac92ec-f8d8-800a-9967-5dd96f7e9787
+
+
+
+Cách cài (ví dụ Windows – env aic)
+conda activate aic
+pip install -r requirements-win.txt
+pip install torch --index-url https://download.pytorch.org/whl/cu124
+
+
+Linux:
+conda activate aic
+pip install -r requirements-linux.txt
+pip install torch --index-url https://download.pytorch.org/whl/cu121
+
+
+macOS:
+conda activate aic
+pip install -r requirements-macos.txt
+pip install torch
+
+
+Ghi chú:
+
+Bạn đã chạy ổn với torch 2.6.0 (CUDA 12.4) → giữ cách cài bằng --index-url như trên là tốt nhất.
+
+faiss-cpu là đủ cho bài toán search hiện tại. Nếu team Linux muốn GPU Faiss, mình thêm hướng dẫn conda riêng.

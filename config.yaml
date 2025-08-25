@@ -1,0 +1,25 @@
+data_root: "E:/AIC/Batch1/BACKUP"
+videos_dir: "E:/AIC/Batch1/BACKUP/video"
+keyframes_dir: "E:/AIC/Batch1/BACKUP/keyframes"
+objects_dir: "E:/AIC/Batch1/BACKUP/objects"
+mediainfo_dir: "E:/AIC/Batch1/BACKUP/media-info"
+clip_features_dir: "E:/AIC/Batch1/BACKUP/clip-features-32"
+clip_features_npy: ""
+
+map_keyframes_dir: "E:/AIC/Batch1/BACKUP/map-keyframes"
+cache_dir: "E:/AIC/z1/cache"
+
+index:
+  type: "faiss_cpu"
+  save_path: "E:/AIC/z1/cache/faiss.index"
+
+retrieval:
+  topk_default: 100
+
+translator:
+  type: "identity"
+  enabled: true
+
+encoder:
+  type: "clip_vit_b32"
+  model_name: "openai/clip-vit-base-patch32"

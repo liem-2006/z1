@@ -1,0 +1,16 @@
+numpy==2.1.3
+pandas==2.2.2
+pyyaml==6.0.2
+tqdm==4.66.4
+pillow==10.4.0
+rich==13.9.4
+
+# HuggingFace stack
+transformers==4.55.4
+huggingface_hub>=0.24.0
+
+# FiftyOne (GUI kiểm tra)
+fiftyone==0.25.3
+
+# FAISS: cài riêng theo OS (xem requirements-*.txt hoặc hướng dẫn bên dưới)
+# PyTorch: cài riêng theo OS (xem hướng dẫn bên dưới)
